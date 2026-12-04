@@ -244,7 +244,7 @@ bash exps/mayoct/test_cs.sh
 
 ## Pretrained checkpoints
 
-All checkpoints are provided in this [Google drive](https://drive.google.com/drive/folders/1qtOra7EDas8gDXGHMsCfSjjIqdvnnb5E?usp=sharing).
+All checkpoints are available on [Hugging Face](https://huggingface.co/ZhenghanFang/learned-proximal-networks/tree/main).
 
 ## Acknowledgements
 
